@@ -2,6 +2,12 @@
 
 A shopping simulator for Android. Browse, add to cart and place orders with no real payment. All the feel of shopping, none of the spending.
 
+## Screenshots
+<table>
+<tr><td><img src="screenshots/1.png" width="200" alt="Buyzz screenshot 1"></td><td><img src="screenshots/2.png" width="200" alt="Buyzz screenshot 2"></td><td><img src="screenshots/3.png" width="200" alt="Buyzz screenshot 3"></td><td><img src="screenshots/4.png" width="200" alt="Buyzz screenshot 4"></td></tr>
+<tr><td><img src="screenshots/5.png" width="200" alt="Buyzz screenshot 5"></td><td><img src="screenshots/6.png" width="200" alt="Buyzz screenshot 6"></td><td><img src="screenshots/7.png" width="200" alt="Buyzz screenshot 7"></td><td><img src="screenshots/8.png" width="200" alt="Buyzz screenshot 8"></td></tr>
+</table>
+
 ## Features
 - Nine categories: Groceries, Fashion, Electronics, Home & Decor, Beauty, Bikes, Cars, Furniture, Toys & Kids
 - Search, product pages with image gallery and specs, wishlist

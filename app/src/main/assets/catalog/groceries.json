@@ -1,0 +1,14 @@
+{
+  "products": [
+    {
+      "id": "8901234567890",
+      "source": "openfoodfacts",
+      "name": "Basmati Rice 5kg",
+      "brand": "India Gate",
+      "sub": "Atta, Rice & Dals",
+      "image": "https://example.com/rice.jpg",
+      "description": "Long grain aged basmati rice.",
+      "attributes": { "Weight": "5 kg", "Type": "Basmati" }
+    }
+  ]
+}

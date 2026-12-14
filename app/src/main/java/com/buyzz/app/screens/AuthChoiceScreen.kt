@@ -80,6 +80,7 @@ fun AuthChoiceScreen(onSignedIn: () -> Unit) {
                 }
             }
         } catch (e: ApiException) {
+            android.util.Log.w("Buyzz", e)
         }
     }
 

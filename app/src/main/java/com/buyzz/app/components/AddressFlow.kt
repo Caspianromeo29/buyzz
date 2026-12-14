@@ -104,6 +104,7 @@ fun AddressFlowDialog(onDismiss: () -> Unit, onSaved: (Address) -> Unit) {
                     error = "Couldn't get your location. Enter your pincode instead."
                 }
             } catch (e: Exception) {
+                android.util.Log.w("Buyzz", e)
                 error = "Couldn't get your location. Enter your pincode instead."
             }
             loading = false

@@ -29,6 +29,7 @@ object HelpApi {
             c.disconnect()
             ok
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             false
         }
     }

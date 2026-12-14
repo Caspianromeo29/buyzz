@@ -23,6 +23,7 @@ object AddressLookup {
         c.disconnect()
         s
     } catch (e: Exception) {
+        android.util.Log.w("Buyzz", e)
         null
     }
 
@@ -37,6 +38,7 @@ object AddressLookup {
                 PinArea(o.optString("Name"), o.optString("District"), o.optString("State"))
             }
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             emptyList()
         }
     }
@@ -52,6 +54,7 @@ object AddressLookup {
                     return@withContext Pair(o.getString("lat").toDouble(), o.getString("lon").toDouble())
                 }
             } catch (e: Exception) {
+                android.util.Log.w("Buyzz", e)
             }
         }
         null
@@ -67,6 +70,7 @@ object AddressLookup {
                 .firstOrNull { it.isNotBlank() } ?: ""
             PlaceInfo(line, city, a.optString("state"), a.optString("postcode"))
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             null
         }
     }

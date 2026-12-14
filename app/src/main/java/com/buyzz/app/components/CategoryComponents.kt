@@ -24,8 +24,6 @@ import com.buyzz.app.buttons.CartIconButton
 import com.buyzz.app.data.CatalogLoader
 import com.buyzz.app.data.Product
 import com.buyzz.app.data.SubInfo
-import com.buyzz.app.screens.FeedItem
-import com.buyzz.app.screens.buildFeed
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
@@ -87,9 +85,7 @@ fun CategoryHomeScreen(
         loading = false
     }
 
-    val feed = remember(products, shown) {
-        buildFeed(products.take(shown), false)
-    }
+    val feed = remember(products, shown) { products.take(shown) }
     val palette = paletteFor(categoryKeyFor(category))
 
     Scaffold(
@@ -161,20 +157,12 @@ fun CategoryHomeScreen(
                 }
                 items(
                     items = feed,
-                    span = { item ->
-                        when (item) {
-                            is FeedItem.Ad -> GridItemSpan(maxLineSpan)
-                            else -> GridItemSpan(3)
-                        }
-                    }
-                ) { item ->
-                    when (item) {
-                        is FeedItem.Ad -> Unit
-                        is FeedItem.Item -> ProductCard(
-                            product = item.product,
-                            onClick = { onProductClick(item.product) }
-                        )
-                    }
+                    span = { _ -> GridItemSpan(3) }
+                ) { product ->
+                    ProductCard(
+                        product = product,
+                        onClick = { onProductClick(product) }
+                    )
                 }
                 if (shown < products.size) {
                     item(span = { GridItemSpan(maxLineSpan) }) {
@@ -207,9 +195,7 @@ fun SubListingScreen(
         loading = false
     }
 
-    val feed = remember(products, shown) {
-        buildFeed(products.take(shown), false)
-    }
+    val feed = remember(products, shown) { products.take(shown) }
 
     val palette = paletteFor(categoryKeyFor(category))
 
@@ -248,20 +234,12 @@ fun SubListingScreen(
             ) {
                 items(
                     items = feed,
-                    span = { item ->
-                        when (item) {
-                            is FeedItem.Ad -> GridItemSpan(maxLineSpan)
-                            else -> GridItemSpan(1)
-                        }
-                    }
-                ) { item ->
-                    when (item) {
-                        is FeedItem.Ad -> Unit
-                        is FeedItem.Item -> ProductCard(
-                            product = item.product,
-                            onClick = { onProductClick(item.product) }
-                        )
-                    }
+                    span = { _ -> GridItemSpan(1) }
+                ) { product ->
+                    ProductCard(
+                        product = product,
+                        onClick = { onProductClick(product) }
+                    )
                 }
                 if (shown < products.size) {
                     item(span = { GridItemSpan(maxLineSpan) }) {

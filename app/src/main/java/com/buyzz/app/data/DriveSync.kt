@@ -53,6 +53,7 @@ object DriveSync {
                 null
             }
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             null
         }
     }
@@ -63,6 +64,7 @@ object DriveSync {
             token = result.accessToken
             token != null
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             false
         }
     }
@@ -76,6 +78,7 @@ object DriveSync {
                 try {
                     upload(json)
                 } catch (e: Exception) {
+                    android.util.Log.w("Buyzz", e)
                 }
             }
         }
@@ -98,6 +101,7 @@ object DriveSync {
                     remoteModified = try {
                         JSONObject(remote).optLong("lastModified")
                     } catch (e: Exception) {
+                        android.util.Log.w("Buyzz", e)
                         0L
                     }
                     if (remoteModified > UserDataStore.lastModified) {
@@ -106,6 +110,7 @@ object DriveSync {
                 }
                 if (UserDataStore.lastModified > remoteModified) upload(UserDataStore.toJson())
             } catch (e: Exception) {
+                android.util.Log.w("Buyzz", e)
             }
         }
     }
@@ -119,6 +124,7 @@ object DriveSync {
             fileId = null
             true
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             false
         }
     }
@@ -168,6 +174,7 @@ object DriveSync {
         return try {
             block(t)
         } catch (e: Unauthorized) {
+            android.util.Log.w("Buyzz", e)
             val ctx = appContext ?: throw e
             token = null
             authorize(ctx, email)

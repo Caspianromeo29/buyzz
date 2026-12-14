@@ -25,7 +25,7 @@ object RewardStore {
     private val levelAt = listOf(0, 3, 8, 20, 50)
 
     private fun root(): org.json.JSONObject =
-        try { org.json.JSONObject(UserDataStore.rewards) } catch (e: Exception) { org.json.JSONObject() }
+        try { org.json.JSONObject(UserDataStore.rewards) } catch (e: Exception) { android.util.Log.w("Buyzz", e); org.json.JSONObject() }
 
     private fun today(): Long {
         val now = System.currentTimeMillis()

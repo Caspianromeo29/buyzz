@@ -1,5 +1,7 @@
 # Buyzz
 
+![Build](https://github.com/Caspianromeo29/buyzz/actions/workflows/build.yml/badge.svg)
+
 A shopping simulator for Android. Browse, add to cart and place orders with no real payment. All the feel of shopping, none of the spending.
 
 ## Screenshots

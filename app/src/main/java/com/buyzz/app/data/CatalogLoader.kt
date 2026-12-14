@@ -98,6 +98,7 @@ object CatalogLoader {
         val arr = try {
             JSONArray(text)
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             return emptyList()
         }
         val out = ArrayList<SearchEntry>(arr.length())
@@ -172,6 +173,7 @@ object CatalogLoader {
         val obj = try {
             JSONObject(text)
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             null
         }
         index = obj
@@ -191,6 +193,7 @@ object CatalogLoader {
                 return body
             }
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
         }
         return if (cache.exists()) cache.readText() else null
     }
@@ -209,6 +212,7 @@ object CatalogLoader {
         val arr = try {
             JSONArray(text)
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             return emptyList()
         }
         val out = ArrayList<Product>()

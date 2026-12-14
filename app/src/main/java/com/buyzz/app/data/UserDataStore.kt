@@ -124,6 +124,7 @@ object UserDataStore {
         val root = try {
             JSONObject(text)
         } catch (e: Exception) {
+            android.util.Log.w("Buyzz", e)
             return false
         }
         val remote = root.optLong("lastModified")

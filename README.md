@@ -2,6 +2,16 @@
 
 A shopping simulator for Android. Browse, add to cart and place orders with no real payment. All the feel of shopping, none of the spending.
 
+## Features
+- Nine categories: Groceries, Fashion, Electronics, Home & Decor, Beauty, Bikes, Cars, Furniture, Toys & Kids
+- Search, product pages with image gallery and specs, wishlist
+- Cart, coupons and a full checkout with no real payment
+- Order history and invoices
+- Sticker album rewards
+- Saved addresses with location lookup
+- Google Sign-In, with your data saved to your own Google Drive
+- Help form with screenshot attachment
+
 ## Built with
 - Kotlin and Jetpack Compose
 - Google Sign-In, Firebase Authentication and Google Drive
@@ -10,7 +20,7 @@ A shopping simulator for Android. Browse, add to cart and place orders with no r
 1. Create your own Firebase project and put `google-services.json` in the `app` folder.
 2. Set your own web client ID (`default_web_client_id`) in `app/src/main/res/values/strings.xml`.
 3. Add `SERVER_HOST=your.server.address` to `local.properties`.
-4. Your server provides the catalog on port 8081 and the help form on port 8083. Server files and the full catalog are not included in this repository.
+4. Your server provides the catalog on port 8081 and the help form on port 8083. Server files and the full catalog are not included in this repository. See the [server guide](docs/CATALOG.md) for the file formats.
 
 ## Future scope: earning with ads
 Buyzz ships without ads. Anyone taking it forward can earn from it with Google AdMob:
@@ -24,3 +34,6 @@ Check the terms of every catalog data source before making money from it, and up
 
 ## Why this is open
 I could not take this all the way. Maybe you can.
+
+## License
+[MIT](LICENSE). It covers the code, not third-party product data or images.

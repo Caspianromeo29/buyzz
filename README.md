@@ -28,7 +28,7 @@ A shopping simulator for Android. Browse, add to cart and place orders with no r
 1. Create your own Firebase project and put `google-services.json` in the `app` folder.
 2. Set your own web client ID (`default_web_client_id`) in `app/src/main/res/values/strings.xml`.
 3. Add `SERVER_HOST=your.server.address` to `local.properties`.
-4. Your server provides the catalog on port 8081 and the help form on port 8083. Server files and the full catalog are not included in this repository. See the [server guide](docs/CATALOG.md) for the file formats.
+4. Your server provides the catalog on port 8081 and the help form on port 8083. The full catalog is not included in this repository. See the [server setup](server/README.md) and [file formats](docs/CATALOG.md).
 
 ## Future scope: earning with ads
 Buyzz ships without ads. Anyone taking it forward can earn from it with Google AdMob:

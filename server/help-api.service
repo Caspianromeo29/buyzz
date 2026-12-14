@@ -1,0 +1,13 @@
+[Unit]
+Description=Buyzz help API
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/help-api
+EnvironmentFile=/home/ubuntu/help-api.env
+ExecStart=/usr/bin/gunicorn -w 1 -b 0.0.0.0:8083 app:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

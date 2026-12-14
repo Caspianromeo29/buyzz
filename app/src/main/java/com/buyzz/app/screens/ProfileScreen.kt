@@ -1248,7 +1248,7 @@ fun PrivacyPolicyScreen(navController: NavController) {
             )
             LegalSection(
                 "3. How We Use Your Information",
-                "We use your information to authenticate you, to personalise the App, to save and restore your profile, addresses and simulated order history, to respond to your support requests, to show advertising, to keep the App secure and to improve it. We do not sell your personal information."
+                "We use your information to authenticate you, to personalise the App, to save and restore your profile, addresses and simulated order history, to respond to your support requests, to keep the App secure and to improve it. We do not sell your personal information."
             )
             LegalSection(
                 "4. Where Your Data Is Stored",

@@ -108,7 +108,7 @@ fun OrderSuccessScreen(navController: NavController) {
         ) {
             val itemCount = order?.items?.sumOf { it.qty } ?: 0
             Text(
-                "$itemCount items  •  ₹${order?.total ?: 0}",
+                "$itemCount items  •  ${com.buyzz.app.components.formatRupees(order?.total ?: 0)}",
                 fontSize = 16.sp,
                 fontWeight = FontWeight.SemiBold
             )

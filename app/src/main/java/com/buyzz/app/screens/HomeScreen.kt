@@ -668,7 +668,7 @@ fun HomeProductCard(product: Product, badgeColor: Color, onClick: () -> Unit) {
                 product = product,
                 modifier = Modifier.fillMaxSize()
             )
-            Box(
+            if (product.discountPercent > 0) Box(
                 modifier = Modifier
                     .align(Alignment.TopStart)
                     .padding(6.dp)
